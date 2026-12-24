@@ -1,0 +1,46 @@
+/* Complète idees.css (fourni) */
+body { background: #f5f6f8; font-family: Arial, Helvetica, sans-serif; }
+
+header { background: #fff; border-bottom: 1px solid #e1e5ea; }
+header a { color: #1f2a33; text-decoration: none; }
+header a:hover { color: #1ea0dc; }
+
+h1 { font-size: 1.6em; margin: 8px 0 20px; }
+
+.carte {
+  background: #fff;
+  border: 1px solid #e1e5ea;
+  border-radius: 6px;
+  padding: 18px 20px;
+}
+.carte h2 { margin: 0; font-size: 1.15em; }
+.carte h2 a { color: #1f2a33; text-decoration: none; }
+.carte h2 a:hover { color: #1ea0dc; }
+.carte p { margin: 0; color: #5f6b76; }
+
+.message { background: #fff; border-radius: 4px; }
+
+button:not(.lien) {
+  justify-self: start;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  background: #1ea0dc;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+button:not(.lien):hover { background: #1786b9; }
+
+.fiche { background: #fff; padding: 20px; border: 1px solid #e1e5ea; border-radius: 6px; }
+.fiche label { font-weight: 600; }
+.fiche input, .fiche textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 10px;
+  margin-top: 4px;
+  border: 1px solid #ccd3da;
+  border-radius: 4px;
+  font: inherit;
+}
+.fiche input:focus, .fiche textarea:focus { outline: none; border-color: #1ea0dc; }

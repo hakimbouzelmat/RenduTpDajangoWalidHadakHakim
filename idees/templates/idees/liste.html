@@ -1,6 +1,7 @@
 {% extends "idees/base.html" %}
 {% block titre %}Toutes les idées{% endblock %}
 {% block contenu %}
+{% load static %}<link rel="stylesheet" href="{% static 'idees/perso.css' %}">
 <h1>Les idées</h1>
 {% for idee in idees %}
   <article class="carte">

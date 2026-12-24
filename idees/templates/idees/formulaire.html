@@ -1,0 +1,11 @@
+{% extends "idees/base.html" %}
+{% block titre %}Proposer une idée{% endblock %}
+{% block contenu %}
+{% load static %}<link rel="stylesheet" href="{% static 'idees/perso.css' %}">
+<h1>Proposer une idée</h1>
+<form method="post" class="fiche">
+  {% csrf_token %}
+  {{ form.as_div }}
+  <button>Proposer</button>
+</form>
+{% endblock %}
